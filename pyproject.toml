@@ -1,0 +1,36 @@
+[project]
+name = "sm_walker"
+version = "0.1.0"
+description = "State Machine Walker"
+authors = [
+    {name = "Nathan Dyer",email = "nathan@nathandyer.dev"}
+]
+license = {text = "GPL-3.0-or-later"}
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+]
+
+[tool.black]
+line-length = 79
+target-version = ['py313']
+
+[tool.flake8]
+max-doc-length = 72
+
+[tool.isort]
+profile = "black"
+multi_line_output = 3
+py_version = 313
+
+[tool.poetry]
+
+[tool.poetry.group.dev.dependencies]
+black = "^25.11.0"
+isort = "^7.0.0"
+pre-commit = "^4.5.0"
+flake8-pyproject = "^1.2.3"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
