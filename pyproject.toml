@@ -17,6 +17,8 @@ target-version = ['py313']
 
 [tool.flake8]
 max-doc-length = 72
+max-line-length = 79
+ignore = ['E501', 'W503']
 
 [tool.isort]
 profile = "black"
