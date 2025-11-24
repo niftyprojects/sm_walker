@@ -22,3 +22,10 @@ repos:
         entry: flake8
         types: [python]
         language: system
+      - id: pytest
+        name: pytest
+        entry: pytest
+        types: [python]
+        language: system
+        pass_filenames: false
+        always_run: true
