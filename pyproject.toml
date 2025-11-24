@@ -13,6 +13,7 @@ dependencies = [
 ]
 
 [project.scripts]
+sm_walker = "sm_walker.main:main"
 sm_walker_demo = "sm_walker.demo:main"
 
 [tool.black]
