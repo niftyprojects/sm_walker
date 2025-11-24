@@ -9,6 +9,7 @@ license = {text = "GPL-3.0-or-later"}
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
+    "pydot (>=4.0.1,<5.0.0)"
 ]
 
 [tool.black]
